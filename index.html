@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>OTOMO 18 — Sega Arcade Interface</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="crt-overlay"></div>
+  <div class="noise-overlay"></div>
+
+  <header class="site-header">
+    <a href="#start" class="logo-mini">OTOMO 18</a>
+
+    <nav class="main-nav">
+      <a href="#level-select">Menu</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- START SCREEN -->
+    <section id="start" class="section start-screen">
+      <div class="grid-bg"></div>
+
+      <div class="start-content reveal">
+        <p class="issue-label">Juillet 2024 · Le magazine comme ça du Japon</p>
+
+        <h1 class="otomo-title">
+          <span>OTOMO</span>
+          <strong>18</strong>
+        </h1>
+
+        <div class="sega-title">SEGA</div>
+
+        <p class="start-subtitle">
+          Transposition d’un magazine imprimé en interface web rétro-arcade.
+        </p>
+
+        <button class="start-button" data-scroll="#level-select">
+          PRESS START
+        </button>
+
+        <p class="insert-coin">INSÉRER UNE PIÈCE · SELECT TO PLAY</p>
+      </div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="section intro-section">
+      <div class="intro-layout reveal">
+        <div>
+          <p class="kicker">Du papier à l’écran</p>
+          <h2>Un magazine transformé en jeu à parcourir.</h2>
+        </div>
+
+        <p>
+          Pour cette transposition, le magazine OTOMO n°18 devient une interface
+          inspirée des écrans de consoles, des bornes d’arcade et des menus de jeux vidéo.
+          Le sommaire imprimé se transforme en écran de sélection de niveaux,
+          et chaque rubrique devient un stage avec sa propre ambiance graphique.
+        </p>
+      </div>
+    </section>
+
+    <!-- LEVEL SELECT -->
+    <section id="level-select" class="section level-select">
+      <div class="section-heading reveal">
+        <p class="kicker">Sommaire interactif</p>
+        <h2>Level Select</h2>
+        
+      </div>
+
+      <div class="levels-list reveal">
+        <a href="#consoles" class="level-card">
+          <span>Level 01</span>
+          <strong>Consoles Sega</strong>
+          <em>Arcade à la maison</em>
+        </a>
+
+        <a href="#mascottes" class="level-card">
+          <span>Level 02</span>
+          <strong>Mascottes</strong>
+          <em>Character Select</em>
+        </a>
+
+        <a href="#suzuki" class="level-card">
+          <span>Level 03</span>
+          <strong>Yu Suzuki</strong>
+          <em>Creator Dossier</em>
+        </a>
+
+        <a href="#visions" class="level-card">
+          <span>Level 04</span>
+          <strong>Sega Visions</strong>
+          <em>Visual Manifesto</em>
+        </a>
+
+        <a href="#sound-room" class="level-card">
+          <span>Level 05</span>
+          <strong>Yuzo Koshiro</strong>
+          <em>Sound Room</em>
+        </a>
+
+        <a href="#bonus-stages" class="level-card bonus-link">
+          <span>Bonus</span>
+          <strong>Stages cachés</strong>
+          <em>Manga · Anime · Tokyo · Ramen</em>
+        </a>
+      </div>
+
+      <button class="go-to-end-arrow" data-scroll="#end-screen" aria-label="Go to end screen"></button>
+      
+    </section>
+
+   
+    <!-- CONSOLES -->
+    <section id="consoles" class="section game-section consoles-section">
+      <div class="section-number">01</div>
+
+      <div class="split-layout reveal">
+        <div class="text-block">
+          <p class="kicker">Level 01</p>
+          <h2>Consoles Sega</h2>
+
+          <p>
+            De l’arcade au salon, Sega construit son identité autour de la vitesse,
+            de la puissance et du défi. Ses consoles ne cherchent pas seulement à entrer
+            dans les foyers : elles tentent de transporter l’énergie des bornes d’arcade
+            dans l’espace domestique.
+          </p>
+        </div>
+
+        <div class="image-free">
+         <img src="assets/sega (1).png" alt="Console Sega">
+        </div>
+      </div>
+
+      <div class="timeline reveal">
+
+  <article class="timeline-card">
+    <div class="timeline-text">
+      <span>1983</span>
+      <h3>SG-1000</h3>
+      <p>Première tentative de Sega dans le jeu vidéo domestique.</p>
+    </div>
+
+    <div class="timeline-image">
+      <img src="assets/sega1983.png" alt="Sega SG-1000">
+    </div>
+  </article>
+
+  <article class="timeline-card">
+    <div class="timeline-text">
+      <span>1985</span>
+      <h3>MASTER SYSTEM</h3>
+      <p>Une console pensée pour rivaliser avec Nintendo.</p>
+    </div>
+
+    <div class="timeline-image">
+      <img src="assets/sega1985.png" alt="Sega Master System">
+    </div>
+  </article>
+
+  <article class="timeline-card">
+    <div class="timeline-text">
+      <span>1988</span>
+      <h3>MEGA DRIVE</h3>
+      <p>L’âge du 16-bit, de la vitesse et du slogan “plus fort que toi”.</p>
+    </div>
+
+    <div class="timeline-image">
+      <img src="assets/sega1988.png" alt="Sega Mega Drive">
+    </div>
+  </article>
+
+  <article class="timeline-card">
+    <div class="timeline-text">
+      <span>1994</span>
+      <h3>SATURN</h3>
+      <p>Une machine ambitieuse, entre arcade, 3D et incertitude commerciale.</p>
+    </div>
+
+    <div class="timeline-image">
+      <img src="assets/sega1994.png" alt="Sega Saturn">
+    </div>
+  </article>
+
+  <article class="timeline-card">
+    <div class="timeline-text">
+      <span>1998</span>
+      <h3>DREAMCAST</h3>
+      <p>Un rêve éveillé, trop fragile mais resté culte.</p>
+    </div>
+
+    <div class="timeline-image">
+      <img src="assets/sega1998.png" alt="Sega Dreamcast">
+    </div>
+  </article>
+
+</div>
+        
+    </section>
+
+    <!-- MASCOTTES -->
+    <section id="mascottes" class="section game-section mascottes-section">
+      <div class="section-number">02</div>
+
+      <div class="section-heading reveal">
+        <p class="kicker">Level 02</p>
+        <h2>Sega et ses mascottes</h2>
+        <p>
+          Avant Sonic, Sega cherche encore son visage. Ses personnages passent de la
+          fantaisie colorée à une énergie plus nerveuse, plus rapide, plus adolescente.
+          Sonic devient alors plus qu’un héros : il devient une réponse graphique et
+          commerciale à Mario.
+        </p>
+      </div>
+
+      <div class="character-select reveal">
+        <article class="character-card">
+          <div class="character-avatar">
+         <img src="assets/opaopa.png" alt="Opa-Opa">
+         </div>
+         <h3>Opa-Opa</h3>
+         <p>Univers coloré, étrange, presque jouet.</p>
+        </article>
+
+        <article class="character-card">
+         <div class="character-avatar">
+         <img src="assets/alex.jpg" alt="Alex Kidd">
+         </div>
+         <h3>Alex Kidd</h3>
+         <p>Une première tentative de mascotte identifiable.</p>
+        </article>
+
+        <article class="character-card active">
+         <div class="character-avatar">
+         <img src="assets/sonic.jpg" alt="Sonic">
+         </div>
+         <h3>Sonic</h3>
+         <p>Vitesse, arrogance, bleu électrique : l’image de Sega se condense dans un personnage.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- YU SUZUKI -->
+    <section id="suzuki" class="section game-section suzuki-section">
+      <div class="section-number">03</div>
+
+      <div class="split-layout reverse reveal">
+        <div class="image-card image-suzuki">
+         <img src="assets/creator.png" alt="Arcade game in Sega office">
+        </div>
+
+        <div class="text-block">
+          <p class="kicker">Level 03</p>
+          <h2>Yu Suzuki</h2>
+
+          <p>
+            Yu Suzuki incarne une vision très physique du jeu vidéo : vitesse,
+            machines, sensations, mouvements. Avec Hang-On, Out Run, Virtua Fighter
+            ou Shenmue, il cherche moins à raconter le jeu qu’à faire ressentir
+            une expérience.
+          </p>
+
+          <div class="mini-grid">
+            <span>Out Run</span>
+            <span>Hang-On</span>
+            <span>Virtua Fighter</span>
+            <span>Shenmue</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIONS -->
+    <section id="visions" class="section game-section visions-section">
+      <div class="section-number">04</div>
+
+      <div class="section-heading reveal">
+        <p class="kicker">Level 04</p>
+        <h2>Sega Visions</h2>
+        <p>
+          L’esthétique Sega repose sur une tension : l’arcade spectaculaire d’un côté,
+          l’imaginaire domestique de l’autre. Couleurs saturées, vitesse, machines,
+          néons, écrans et promesse technologique construisent une identité immédiatement
+          reconnaissable.
+        </p>
+      </div>
+
+      <div class="manifesto-wall reveal">
+        <span>VITESSE</span>
+        <span>BLEU</span>
+        <span>ARCADE</span>
+        <span>3D</span>
+        <span>BRUIT</span>
+        <span>MACHINE</span>
+        <span>FUTUR</span>
+        <span>ÉCRAN</span>
+      </div>
+    </section>
+
+    <!-- SOUND ROOM -->
+    <section id="sound-room" class="section game-section sound-section">
+      <div class="section-number">05</div>
+
+      <div class="split-layout reveal">
+        <div class="text-block">
+          <p class="kicker">Level 05</p>
+          <h2>Yuzo Koshiro</h2>
+
+          <p>
+            Avec Yuzo Koshiro, la musique de jeu vidéo devient une vraie matière
+            graphique et émotionnelle. Les sons électroniques, les rythmes de club
+            et les limites techniques des consoles 16-bit produisent une esthétique
+            sonore immédiatement identifiable.
+          </p>
+        </div>
+
+        <div class="sound-player">
+          <div class="player-screen">
+            <p>16-BIT SOUND ROOM</p>
+            <h3>STREETS OF RAGE</h3>
+            <div class="equalizer">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="track-list">
+            <button>01 · Streets of Rage</button>
+            <button>02 · Shinobi</button>
+            <button>03 · The Scheme</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BONUS STAGES -->
+    <section id="bonus-stages" class="section bonus-stages">
+      <div class="section-heading reveal">
+        <p class="kicker">Bonus Stages</p>
+        <h2>Le magazine comme monde ouvert</h2>
+        <p>
+          Comme dans le magazine, le site ne reste pas enfermé dans SEGA.
+          Il s’ouvre vers d’autres zones de la culture japonaise : manga, animation,
+          cinéma, lieux, cuisine et imaginaires croisés.
+        </p>
+      </div>
+
+      <div class="bonus-grid reveal">
+        <article class="bonus-card yellow">
+          <span>Bonus 01</span>
+          <h3>Heta-Uma</h3>
+          <p>Une esthétique volontairement maladroite, entre manga alternatif et dessin brut.</p>
+        </article>
+
+        <article class="bonus-card blue">
+          <span>Bonus 02</span>
+          <h3>Bretagne et Japon</h3>
+          <p>Un détour culturel autour des liens imaginaires entre paysages bretons et regards japonais.</p>
+        </article>
+
+        <article class="bonus-card pink">
+          <span>Bonus 03</span>
+          <h3>Trigger</h3>
+          <p>Une énergie d’animation excessive, rapide, colorée et volontairement instable.</p>
+        </article>
+
+        <article class="bonus-card dark">
+          <span>Bonus 04</span>
+          <h3>Laserdisc</h3>
+          <p>Une pause cinématographique entre vitesse, voiture et image analogique.</p>
+        </article>
+
+        <article class="bonus-card green">
+          <span>Bonus 05</span>
+          <h3>Adresses japonaises</h3>
+          <p>Un carnet de lieux cachés à Tokyo, comme une carte bonus.</p>
+        </article>
+
+        <article class="bonus-card teal">
+          <span>Bonus 06</span>
+          <h3>Ramen Rider</h3>
+          <p>Un entretien culinaire autour du ramen, du voyage et de la mémoire du goût.</p>
+        </article>
+
+        <article class="bonus-card cream">
+          <span>Bonus 07</span>
+          <h3>Kakigori</h3>
+          <p>La recette finale, comme un écran de fin léger et rafraîchissant.</p>
+        </article>
+
+        <article class="bonus-card white">
+          <span>Bonus 08</span>
+          <h3>Chroniques</h3>
+          <p>Une revue des sorties récentes, transformée en petites cartes de lecture.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TRANSFORMATION -->
+    <section class="section transformation-section">
+      <div class="section-heading reveal">
+        <p class="kicker">Transposition</p>
+        <h2>Ce qui change entre le papier et l’écran</h2>
+      </div>
+
+      <div class="transformation-grid reveal">
+        <article>
+          <h3>Couverture</h3>
+          <p>Elle devient un écran d’accueil, proche d’un écran “Press Start”.</p>
+        </article>
+
+        <article>
+          <h3>Sommaire</h3>
+          <p>Il devient un menu interactif, comme une sélection de niveaux.</p>
+        </article>
+
+        <article>
+          <h3>Pages</h3>
+          <p>La pagination est remplacée par une navigation par écrans, comme dans un jeu.</p>
+        </article>
+
+        <article>
+          <h3>Rubriques</h3>
+          <p>Chaque rubrique devient un stage avec une ambiance graphique propre.</p>
+        </article>
+
+        <article>
+          <h3>Images</h3>
+          <p>Elles changent d’échelle et deviennent des écrans, cartes ou intermissions.</p>
+        </article>
+
+        <article>
+          <h3>Texte</h3>
+          <p>Les longs articles sont fragmentés en blocs courts adaptés à la lecture web.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- END SCREEN -->
+    <section id="end-screen" class="section end-screen">
+      <div class="end-content reveal">
+        <p class="kicker">End Screen</p>
+        <h2>GAME OVER?</h2>
+
+        <p>
+          Le site conserve l’énergie graphique du magazine tout en changeant son mode
+          de lecture : on ne feuillette plus un objet, on traverse une interface.
+        </p>
+
+        <button class="start-button" data-scroll="#start">
+          RESTART
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
